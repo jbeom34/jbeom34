@@ -29,7 +29,34 @@
 
 ## 🎮 게임 개발 · [JBgame-develop](https://github.com/JBgame-develop)
 
-기상 프로젝트와 분리해 게임 개발 프로젝트를 이 조직에서 관리합니다. 현재 개발 중이며, 공개할 수 있는 단계가 되면 이곳에 소개를 추가하겠습니다.
+**2D 픽셀아트 메트로배니아**를 처음부터 Steam 출시까지 목표로 개발하고 있습니다. 저장소는 비공개로 운영하며, 진행 상황을 이곳에 정리합니다.
+
+| 항목 | 내용 |
+|---|---|
+| 엔진 | Godot 4.7 (GDScript) |
+| 내부 해상도 | 640×360 픽셀 퍼펙트 (정수 배율: 1080p 3배 · 1440p 4배 · 4K 6배) |
+| 진행 방식 | Lesson 단위 커밋 + 개발일지, PHASE 완료마다 태그 |
+| 목표 | Steam 출시 (Windows) |
+
+**로드맵**
+
+| PHASE | 내용 | 상태 |
+|---|---|---|
+| 0 | 준비: 도구 설치, Git 기본기(브랜치·PR·Issues·태그) | 🚧 진행 중 (Lesson 1 완료) |
+| 1 | Godot & GDScript 기초 | ⏳ |
+| 2 | 플레이어 조작: 가속/감속, 가변 점프, 코요테 타임, 점프 버퍼 | ⏳ |
+| 3 | 레벨 제작: TileMapLayer, Camera2D, 함정·리스폰 | ⏳ |
+| 4 | 애니메이션 & 유한 상태 머신(FSM) | ⏳ |
+| 5 | 전투 & 적 AI, 보스 패턴 | ⏳ |
+| 6 | 메트로배니아 핵심: 방 전환, 능력 게이팅, 월드 맵, 세이브 | ⏳ |
+| 7 | UI · 사운드 · 연출 (히트스톱, 화면 흔들림, 파티클) | ⏳ |
+| 8 | 버티컬 슬라이스 · 플레이테스트 | ⏳ |
+| 9 | 폴리싱 · 게임패드 · 최적화 · 빌드 자동화 | ⏳ |
+| 10 | Steam 출시: 스토어 페이지, 데모, 넥스트 페스트 | ⏳ |
+
+**최근 진행**
+- 2026-12-04: 개발 커리큘럼 수립, Lesson 1 완료 (프로젝트 생성 · 픽셀 퍼펙트 설정 · 첫 푸시)
+- 2026-12-04: Lesson 2 시작 (Git 기본기)
 
 ## 📚 학습 기록
 
@@ -38,7 +65,9 @@
 | [linux-study-portfolio](https://github.com/jbeom34/linux-study-portfolio) | 리눅스 학습 기록 |
 
 ## 기술
-Python (pandas, numpy, requests) · SQLite · FastAPI · Chart.js · WSL2(Ubuntu) · Git/GitHub
+- **기상 도구**: Python (pandas, numpy, requests) · SQLite · FastAPI · Chart.js · WSL2(Ubuntu)
+- **게임**: Godot 4 (GDScript) · Aseprite
+- **공통**: Git/GitHub (GitHub Desktop)
 
 ## 연락
 - GitHub: [@jbeom34](https://github.com/jbeom34)
